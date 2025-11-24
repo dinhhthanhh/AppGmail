@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Gmail</string>
+    <string name="menu_desc">Menu</string>
+    <string name="inbox_title">Inbox</string>
+    <string name="search_desc">Search</string>
+    <string name="compose_desc">Soạn thảo</string>
+</resources>
